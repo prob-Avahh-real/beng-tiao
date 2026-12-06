@@ -7,7 +7,6 @@
   "scripts": {
     "build": "node scripts/build-web.js",
     "start": "npm run build && npx --yes serve www -p 5192",
-    "test": "node --test test/*.test.js",
     "test:coverage": "c8 --check-coverage --lines 90 --functions 90 --statements 90 --branches 80 node --test test/*.test.js",
     "test:flow": "npm run test:coverage && npm run build && npm run apk:debug",
     "sync:android": "npm run build && npx cap sync android",
